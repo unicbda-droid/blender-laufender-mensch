@@ -13,7 +13,8 @@ Erstellt und animiert vollständig per Code (Blender 5.2.2 LTS / MCP-gesteuert).
 | `laufender-mensch.blend` | Fertige Szene: Figur `HumanRig`, Armatur, Animation, Kamera, Licht, Boden |
 | `build_figur.py` | Baut die Figur + Armatur von Grund auf (Primitiven-Methode) |
 | `animiere_lauf.py` | Erstellt die Lauf-Animation `RunCycle` auf der Armatur |
-| `docs/` | Details zur Rigging- und Animations-Architektur |
+| `docs/architektur.md` | Rigging- & Animations-Architektur im Detail |
+| `docs/setup-llama-opencode-blender.md` | Komplette Setup-Doku: llama.cpp + Qwen4 35B A3B Q4_K_M, llama-server-Start, OpenCode-Config, Blender-MCP |
 
 ## Schnellstart
 
